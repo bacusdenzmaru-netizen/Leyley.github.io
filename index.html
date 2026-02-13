@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leyley 💗</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background:linear-gradient(180deg,#3b001f,#6b0036);
+  color:white;
+  min-height:100vh;
+  overflow-x:hidden;
+  text-align:center;
+}
+
+/* HEART RAIN */
+.heart{
+  position:fixed;
+  top:-10px;
+  color:pink;
+  font-size:18px;
+  animation:fall linear forwards;
+  z-index:0;
+}
+@keyframes fall{
+  to{
+    transform:translateY(110vh);
+    opacity:0;
+  }
+}
+
+/* HEADER */
+h1{
+  font-family:'Pacifico', cursive;
+  margin-top:20px;
+  font-size:2.2rem;
+}
+.subtitle{
+  opacity:.9;
+  margin-bottom:10px;
+}
+
+/* PHOTO */
+.photo{
+  width:180px;
+  height:180px;
+  border-radius:20px;
+  object-fit:cover;
+  border:4px solid pink;
+  box-shadow:0 0 20px rgba(255,105,180,.6);
+  margin:15px auto;
+}
+
+/* QUESTION */
+.question{
+  margin-top:10px;
+  font-size:1.4rem;
+}
+
+/* BUTTONS */
+.buttons{
+  margin-top:15px;
+  position:relative;
+  height:120px;
+}
+
+button{
+  padding:12px 22px;
+  border:none;
+  border-radius:30px;
+  font-size:1.1rem;
+  cursor:pointer;
+  transition:.3s;
+}
+
+#yes{
+  background:#ff4d8d;
+  color:white;
+}
+
+#no{
+  background:#444;
+  color:white;
+  position:absolute;
+}
+
+/* ENVELOPE */
+.envelope{
+  margin:25px auto;
+  width:90%;
+  max-width:380px;
+  background:#ffb6c1;
+  border-radius:20px;
+  padding:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,.4);
+  display:none;
+}
+
+.envelope h2{
+  font-family:'Pacifico', cursive;
+  color:#6b0036;
+}
+
+.letter{
+  background:white;
+  color:#333;
+  border-radius:15px;
+  padding:15px;
+  max-height:260px;
+  overflow-y:auto;
+  margin-top:10px;
+  font-size:.95rem;
+  line-height:1.6;
+}
+
+/* HEART EXPLOSION */
+.explode{
+  position:absolute;
+  color:pink;
+  font-size:20px;
+  animation:boom 1s ease-out forwards;
+}
+@keyframes boom{
+  to{
+    transform:translate(var(--x),var(--y)) scale(0);
+    opacity:0;
+  }
+}
+</style>
+</head>
+<body>
+
+<h1>Leyley 💖</h1>
+<p class="subtitle">You’re everywhere in my heart</p>
+
+<img class="photo" src="data:image/jpeg;base64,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
